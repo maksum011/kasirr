@@ -1,0 +1,2 @@
+# kasirr
+kasir kedai
